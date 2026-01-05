@@ -61,6 +61,10 @@ export interface Expense {
   paid_by?: Profile;
   items?: ExpenseItem[];
   splits?: ExpenseSplit[];
+  is_public: boolean;
+  share_token: string | null;
+  expires_at: string | null;
+  guest_participants?: GuestParticipant[];
 }
 
 export interface ExpenseItem {
@@ -98,6 +102,8 @@ export interface ExpenseSplit {
   is_paid: boolean;
   created_at: string;
   profile?: Profile;
+  guest_participant_id: string | null;
+  guest?: GuestParticipant;
 }
 
 export type SettlementStatus = "pending" | "confirmed" | "cancelled";
@@ -138,5 +144,14 @@ export interface Notification {
   is_read: boolean;
   related_entity_id: string | null;
   related_entity_type: string | null;
+  created_at: string;
+}
+
+export interface GuestParticipant {
+  id: string;
+  expense_id: string;
+  name: string;
+  phone: string | null;
+  email: string | null;
   created_at: string;
 }
