@@ -11,10 +11,10 @@ const content = [
     content: (
       <div className="flex h-full w-full items-center justify-center text-white">
         <Image
-          src="/receipt.jpg"
+          src="/struk.gif"
           width={300}
           height={300}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain"
           alt="linear board demo"
         />
       </div>
@@ -27,10 +27,10 @@ const content = [
     content: (
       <div className="flex h-full w-full items-center justify-center text-white">
         <Image
-          src="/group.jpg"
+          src="/assign.gif"
           width={300}
           height={300}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain"
           alt="linear board demo"
         />
       </div>
@@ -43,10 +43,10 @@ const content = [
     content: (
       <div className="flex h-full w-full items-center justify-center  text-white">
         <Image
-          src="/pay.jpg"
+          src="/pay.gif"
           width={300}
           height={300}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain"
           alt="linear board demo"
         />
       </div>
@@ -57,7 +57,7 @@ const content = [
 export default function HowItWorks() {
   return (
     <section className="px-6 py-10 relative">
-      <div className="mx-auto max-w-300 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-300">
         <div className="flex flex-col gap-4 mb-12 text-center md:text-left">
           <h2 className="text-3xl text-gray-900 font-black tracking-tight sm:text-4xl max-w-180">
             Cara Kerja Split Bill di SplitIn

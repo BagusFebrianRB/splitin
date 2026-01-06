@@ -1,5 +1,6 @@
 import Hero from "@/components/landing/Hero";
 import Features from "@/components/landing/Features";
+import WhoItsFor from "@/components/landing/WhoItsFor";
 import HowItWorks from "@/components/landing/HowItWorks";
 import InstallPWA from "@/components/landing/InstallPWA";
 import Footer from "@/components/landing/Footer";
@@ -15,6 +16,11 @@ export default function LandingPage() {
       {/* Features Section */}
       <section id="features" className="py-10">
         <Features />
+      </section>
+
+      {/* Who Its For */}
+      <section className="py-10">
+        <WhoItsFor />
       </section>
 
       {/* How It Works */}

@@ -45,14 +45,6 @@ export const StickyScroll = ({
     "#14532d", // green-600
     "#1c1917", // black
   ];
-  const linearGradients = [
-    "linear-gradient(to bottom right, #06b6d4, #10b981)", // cyan-500 to emerald-500
-    "linear-gradient(to bottom right, #ec4899, #6366f1)", // pink-500 to indigo-500
-    "linear-gradient(to bottom right, #f97316, #eab308)", // orange-500 to yellow-500
-  ];
-
-  const backgroundGradient =
-    linearGradients[activeCard % linearGradients.length];
 
   return (
     <motion.div
@@ -101,9 +93,8 @@ export const StickyScroll = ({
         </div>
       </div>
       <div
-        style={{ background: backgroundGradient }}
         className={cn(
-          "sticky top-10 hidden h-60 w-80 overflow-hidden rounded-md bg-white lg:block",
+          "sticky top-10 hidden h-60 w-80 overflow-hidden rounded-md lg:block",
           contentClassName
         )}
       >
